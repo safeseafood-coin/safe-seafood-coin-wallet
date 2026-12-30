@@ -36,7 +36,7 @@ The wallet creates a new wallet or restores one from a recovery phrase. Keys sta
 
 The wallet connects to the SSF network and shows your balance after each transaction confirms. The project also records shellfish and seafood harvest tags and parasite destruction records on its own blockchain. The guides in this account explain how those records work and how to look them up.
 
-## Wallet tasks that matter most
+## Wallet tasks that matter most.
 
 - **Install the current release.** Follow the [Safe SeaFood Coin wallet download guide](https://github.com/safeseafood-coin/ssf-wallet-guide/blob/HEAD/safe-seafood-coin-wallet-download.md) for the file that fits your system, then use the [setup checklist](https://github.com/safeseafood-coin/ssf-wallet-guide/blob/HEAD/safe-seafood-coin-wallet-setup.md) for the first session.
 - **Pick your platform guide.** The [Windows install guide](https://github.com/safeseafood-coin/ssf-wallet-guide/blob/HEAD/safe-seafood-coin-windows-wallet.md), the [macOS DMG guide](https://github.com/safeseafood-coin/ssf-wallet-guide/blob/HEAD/safe-seafood-coin-macos-wallet.md) and the [Linux ZIP guide](https://github.com/safeseafood-coin/ssf-wallet-guide/blob/HEAD/safe-seafood-coin-linux-wallet.md) walk through each installer step.
